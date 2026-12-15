@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Board Game Catalog</title>
+  <link rel="stylesheet" href="core/global.css">
+  <link rel="stylesheet" href="features/dashboard/dashboard.css">
+  <link rel="stylesheet" href="features/collection/collection.css">
+  <link rel="stylesheet" href="features/wishlist/wishlist.css">
+  <link rel="stylesheet" href="features/game-actions/forms.css">
+  <link rel="stylesheet" href="features/game-actions/notifications.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#dashboard"><span aria-hidden="true">⚄</span> Board Game<br>Catalog</a>
+      <nav>
+        <a href="#dashboard" data-page="dashboard">Dashboard</a>
+        <a href="#collection" data-page="collection">My Collection</a>
+        <a href="#wishlist" data-page="wishlist">Wishlist</a>
+      </nav>
+    </aside>
+    <main id="main-content" aria-busy="true"><p>Loading catalog…</p></main>
+  </div>
+  <div id="modal-container"></div>
+  <div id="notification-container" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="core/app.js"></script>
+</body>
+</html>
